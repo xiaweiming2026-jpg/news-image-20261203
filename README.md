@@ -4,7 +4,7 @@
 
 A program that sums up the world news of **Thursday, 3 December 2026** in a single image. It is an entry for the make.fun bounty [“Sum up 3 December's world news in one image”](https://make.fun/bounty/news-image-20261203) (`news-image-20261203`).
 
-![Sample output](sample.png)
+Run `python3 main.py` to produce the poster: it writes `/output/entry.png` (1024 × 1024, 19,403 bytes).
 
 ## About this project
 
@@ -52,8 +52,7 @@ The program writes the image to `/output/entry.png` (falling back to `./entry.pn
 ```
 .
 ├── main.py       # the program (Python 3, standard library only)
-├── README.md     # this file
-└── sample.png    # sample output produced by running main.py
+└── README.md     # this file
 ```
 
 ## Outputs
