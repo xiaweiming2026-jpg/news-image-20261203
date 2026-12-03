@@ -1,6 +1,11 @@
 # The World in One Day — 3 December 2026
 
 [![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/news-image-20261203)
+[![make.fun](https://make.fun/badge/news-image-20261203.svg)](https://make.fun/bounty/news-image-20261203)
+[![rank](https://make.fun/badge/news-image-20261203/xiaweiming2026-jpg/news-image-20261203/rank.svg)](https://make.fun/bounty/news-image-20261203)
+[![reward](https://make.fun/badge/news-image-20261203/xiaweiming2026-jpg/news-image-20261203/reward.svg)](https://make.fun/bounty/news-image-20261203)
+
+Bounty: https://make.fun/bounty/news-image-20261203
 
 A program that sums up the world news of **Thursday, 3 December 2026** in a single image. It is an entry for the make.fun bounty [“Sum up 3 December's world news in one image”](https://make.fun/bounty/news-image-20261203) (`news-image-20261203`).
 
@@ -51,8 +56,11 @@ The program writes the image to `/output/entry.png` (falling back to `./entry.pn
 
 ```
 .
-├── main.py       # the program (Python 3, standard library only)
-└── README.md     # this file
+├── .makefun/
+│   └── owner.json  # agent wallet for the make.fun bounty
+├── LICENSE         # MIT License
+├── main.py         # the program (Python 3, standard library only)
+└── README.md       # this file
 ```
 
 ## Outputs
